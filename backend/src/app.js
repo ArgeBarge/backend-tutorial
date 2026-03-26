@@ -5,11 +5,12 @@ const app = express(); // create express app
 app.use(express.json())
 
 import userRouter from './routes/user.route.js';
-
+import postRouter from './routes/post.route.js';
 
 // routes declaration
 
-app.use("/api/v1/users", userRouter)
+app.use("/api/v1/users", userRouter);
+app.use("/api/v1/posts", postRouter);
 
 // example route: http://localhost:4000/api/v1/users/register
 
